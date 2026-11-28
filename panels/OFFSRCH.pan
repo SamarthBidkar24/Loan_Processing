@@ -1,0 +1,16 @@
+)ATTR
+% TYPE(TEXT) INTENS(HIGH)
++ TYPE(TEXT) INTENS(LOW)
+_ TYPE(INPUT) INTENS(HIGH) CAPS(ON) JUST(LEFT)
+! TYPE(OUTPUT) INTENS(HIGH)
+)BODY WIDTH(80)
+% BANK OFFICIAL SEARCH
++
++ Application number :_APPID   +  LN and six digits
++
+!ERRMSG
++
++ Enter = search, F3 = log out
+)INIT
+  .CURSOR = APPID
+)END

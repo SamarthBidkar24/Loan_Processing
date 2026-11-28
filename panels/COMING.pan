@@ -1,0 +1,10 @@
+)ATTR
+% TYPE(TEXT) INTENS(HIGH)
++ TYPE(TEXT)
+)BODY
+%LOAN APPLICATION PROCESSING
++
++Coming soon
++
++Press ENTER to return.
+)END

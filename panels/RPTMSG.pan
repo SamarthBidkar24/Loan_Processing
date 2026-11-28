@@ -1,0 +1,13 @@
+)ATTR
+% TYPE(TEXT) INTENS(HIGH)
++ TYPE(TEXT) INTENS(LOW)
+! TYPE(OUTPUT) INTENS(HIGH)
+)BODY WIDTH(80)
+% REPORT REQUEST
++
++ &MSG
++ &MSG2
++ &MSG3
++
++ Press Enter to return to the official menu.
+)END

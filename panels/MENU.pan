@@ -1,0 +1,14 @@
+)ATTR
+% TYPE(TEXT) INTENS(HIGH)
++ TYPE(TEXT)
+_ TYPE(INPUT) INTENS(HIGH) CAPS(ON)
+)BODY
+%LOAN APPLICATION PROCESSING
++
++ 1  Apply for loan
++ 2  Bank official
++ X  Exit
++
++ Option ===> _ZCMD
++ &ZERRMSG
+)END

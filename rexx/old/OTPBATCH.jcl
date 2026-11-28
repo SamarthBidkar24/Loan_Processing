@@ -1,0 +1,18 @@
+//OTPBATCH JOB (ACCT),'LOAN OTP INPUT'
+// SET HLQ=YOURID
+//* Replace ACCT and YOURID with your site values.
+//* TEST mode uses the fixed OTP internally and does not print it.
+//STEP1    EXEC PGM=IKJEFT01
+//SYSEXEC  DD DSN=&HLQ..SOURCE,DISP=SHR
+//APPLDD   DD DSN=&HLQ..LOAN.APPL,DISP=MOD
+//SYSTSPRT DD SYSOUT=*
+//SYSTSIN  DD *
+  %OTPINTK TEST
+LN009901
+Mira Patel
+ABCDE1234F
+9876543210
+PL
+50000
+60000
+/*

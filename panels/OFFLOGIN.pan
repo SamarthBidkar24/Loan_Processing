@@ -1,0 +1,18 @@
+)ATTR
+% TYPE(TEXT) INTENS(HIGH)
++ TYPE(TEXT) INTENS(LOW)
+_ TYPE(INPUT) INTENS(NON) CAPS(ON) JUST(LEFT)
+? TYPE(INPUT) INTENS(NON) CAPS(OFF) JUST(LEFT)
+! TYPE(OUTPUT) INTENS(HIGH)
+)BODY WIDTH(80)
+% BANK OFFICIAL LOGIN
++
++ Official ID . . . . :_OID    +
++ Password . . . . . .:?PW                  +
++
+!ERRMSG
++
++ Enter = login, F3 = back
+)INIT
+  .CURSOR = OID
+)END

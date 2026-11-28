@@ -1,0 +1,19 @@
+)ATTR
+% TYPE(TEXT) INTENS(HIGH)
++ TYPE(TEXT)
+_ TYPE(INPUT) INTENS(HIGH) CAPS(ON) JUST(LEFT)
+! TYPE(OUTPUT) INTENS(HIGH)
+)BODY WIDTH(80)
+% OTP VERIFICATION
++
++ OTP sent to mobile ending in &MASK
++
++ Enter OTP: _OTPIN +
++
++ Type R to resend, F3 to cancel
++ &OTPSHOW
++
+!ERRMSG
+)INIT
+  .CURSOR = OTPIN
+)END
